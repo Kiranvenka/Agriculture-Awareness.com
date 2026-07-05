@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rural Development: Agriculture Awareness Program for Sustainable Farming by GATES Institute of Technology.">
+  <meta name="keywords" content="rural development, agriculture awareness, sustainable farming, CSP, GATES Institute of Technology">
+  <meta name="author" content="GATES Institute of Technology">
+  <title>Rural Development CSP | Agriculture Awareness Program</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232E7D32'/%3E%3Ccircle cx='46' cy='18' r='7' fill='%23F9D77E'/%3E%3Cpath d='M14 45c7-12 18-19 36-23-6 13-17 22-36 23Z' fill='%2381C784'/%3E%3Cpath d='M16 48c10-9 20-14 33-17' fill='none' stroke='%23FFFFFF' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M31 43V25m0 0c-7 0-12-4-14-10 7 0 12 4 14 10Zm0 0c7 0 12-4 14-10-7 0-12 4-14 10Z' fill='none' stroke='%23FFFFFF' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Loading website">
+    <div class="loader-mark"></div>
+    <p>Preparing awareness portal...</p>
+  </div>
+  <div class="progress-bar" id="progressBar"></div>
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-home" viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5V20H6v-7h12"/></symbol>
+    <symbol id="icon-about" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM12 10v6M12 7h.01"/></symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10ZM12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></symbol>
+    <symbol id="icon-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 12c-5 0-8-3-8-8 5 0 8 3 8 8ZM12 12c5 0 8-3 8-8-5 0-8 3-8 8Z"/></symbol>
+    <symbol id="icon-modern" viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></symbol>
+    <symbol id="icon-schemes" viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7V3ZM15 3v5h4M10 12h6M10 16h6M10 8h2"/></symbol>
+    <symbol id="icon-survey" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-5M12 16V7M17 16v-8"/></symbol>
+    <symbol id="icon-gallery" viewBox="0 0 24 24"><path d="M4 5h16v14H4V5ZM7 16l4-4 3 3 2-2 3 3M8 9h.01"/></symbol>
+    <symbol id="icon-team" viewBox="0 0 24 24"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM3 21a6 6 0 0 1 12 0M17 11a3 3 0 1 0 0-6M16 15a5 5 0 0 1 5 5"/></symbol>
+    <symbol id="icon-timeline" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM12 7v5l3 2"/></symbol>
+    <symbol id="icon-faq" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM9.5 9a2.6 2.6 0 1 1 4.1 2.1c-.9.6-1.6 1.1-1.6 2.4M12 17h.01"/></symbol>
+    <symbol id="icon-contact" viewBox="0 0 24 24"><path d="M4 6h16v12H4V6ZM4 7l8 6 8-6"/></symbol>
+    <symbol id="icon-send" viewBox="0 0 24 24"><path d="M4 12 21 4l-7 16-3-7-7-1ZM11 13l10-9"/></symbol>
+    <symbol id="icon-top" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Rural Development CSP home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" focusable="false">
+            <circle class="logo-sun" cx="46" cy="18" r="7"></circle>
+            <path class="logo-field" d="M14 45c7-12 18-19 36-23-6 13-17 22-36 23Z"></path>
+            <path class="logo-row" d="M16 48c10-9 20-14 33-17"></path>
+            <path class="logo-sprout" d="M31 43V25m0 0c-7 0-12-4-14-10 7 0 12 4 14 10Zm0 0c7 0 12-4 14-10-7 0-12 4-14 10Z"></path>
+          </svg>
+        </span>
+        <span>
+          <strong>Rural Development CSP</strong>
+          <small>GATES Institute of Technology</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><svg class="ui-icon" aria-hidden="true"><use href="#icon-menu"></use></svg><span>Menu</span></button>
+      <div class="nav-panel" id="navPanel">
+        <ul class="nav-links">
+          <li><a href="#home"><svg class="ui-icon" aria-hidden="true"><use href="#icon-home"></use></svg><span>Home</span></a></li>
+          <li><a href="#about"><svg class="ui-icon" aria-hidden="true"><use href="#icon-about"></use></svg><span>About</span></a></li>
+          <li><a href="#objectives"><svg class="ui-icon" aria-hidden="true"><use href="#icon-target"></use></svg><span>Objectives</span></a></li>
+          <li><a href="#agriculture"><svg class="ui-icon" aria-hidden="true"><use href="#icon-sprout"></use></svg><span>Agriculture</span></a></li>
+          <li><a href="#modern"><svg class="ui-icon" aria-hidden="true"><use href="#icon-modern"></use></svg><span>Modern</span></a></li>
+          <li><a href="#schemes"><svg class="ui-icon" aria-hidden="true"><use href="#icon-schemes"></use></svg><span>Schemes</span></a></li>
+          <li><a href="#survey"><svg class="ui-icon" aria-hidden="true"><use href="#icon-survey"></use></svg><span>Survey</span></a></li>
+          <li><a href="#gallery"><svg class="ui-icon" aria-hidden="true"><use href="#icon-gallery"></use></svg><span>Gallery</span></a></li>
+          <li><a href="#team"><svg class="ui-icon" aria-hidden="true"><use href="#icon-team"></use></svg><span>Team</span></a></li>
+          <li><a href="#timeline"><svg class="ui-icon" aria-hidden="true"><use href="#icon-timeline"></use></svg><span>Timeline</span></a></li>
+          <li><a href="#faq"><svg class="ui-icon" aria-hidden="true"><use href="#icon-faq"></use></svg><span>FAQ</span></a></li>
+          <li><a href="#contact"><svg class="ui-icon" aria-hidden="true"><use href="#icon-contact"></use></svg><span>Contact</span></a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="toggle-dot"></span>
+          <span id="themeLabel">Light</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Academic Year 2025-2026</p>
+          <h1>Rural Development: Agriculture Awareness Program for Sustainable Farming</h1>
+          <p class="typing" id="typingText">Empowering Farmers Through Knowledge</p>
+          <p class="hero-subtitle">Building Sustainable Villages Through Modern Agriculture</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#about">Explore</a>
+            <a class="btn secondary" href="#survey">Survey Dashboard</a>
+            <a class="btn ghost" href="#schemes">Government Schemes</a>
+          </div>
+        </div>
+        <div class="hero-card reveal delay-1" aria-label="Project highlights">
+          <div class="farmer-illustration floating" aria-hidden="true">
+            <svg viewBox="0 0 420 320" role="img" aria-label="Farmer field illustration">
+              <defs>
+                <linearGradient id="fieldGradient" x1="0" x2="1">
+                  <stop stop-color="#43A047"/>
+                  <stop offset="1" stop-color="#8BC34A"/>
+                </linearGradient>
+              </defs>
+              <circle cx="320" cy="72" r="38" fill="#F9D77E"/>
+              <path d="M20 245 C105 195 170 210 240 176 C310 142 365 155 410 124 L410 320 L20 320 Z" fill="url(#fieldGradient)"/>
+              <path d="M0 280 C110 240 210 250 420 185 L420 320 L0 320 Z" fill="#2E7D32"/>
+              <path d="M65 250 C140 232 235 225 360 198" fill="none" stroke="#C8E6C9" stroke-width="8" stroke-linecap="round"/>
+              <path d="M90 282 C165 258 260 252 384 218" fill="none" stroke="#C8E6C9" stroke-width="8" stroke-linecap="round"/>
+              <g transform="translate(164 70)">
+                <circle cx="44" cy="42" r="24" fill="#7A4F2D"/>
+                <path d="M10 45 C25 15 62 4 88 32 C65 35 42 42 10 45 Z" fill="#F7C75B"/>
+                <path d="M25 70 L67 70 L82 159 L8 159 Z" fill="#FFFFFF"/>
+                <path d="M28 80 L4 132" stroke="#7A4F2D" stroke-width="12" stroke-linecap="round"/>
+                <path d="M64 80 L104 122" stroke="#7A4F2D" stroke-width="12" stroke-linecap="round"/>
+                <path d="M20 159 L8 222" stroke="#2E7D32" stroke-width="14" stroke-linecap="round"/>
+                <path d="M68 159 L84 222" stroke="#2E7D32" stroke-width="14" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+          <div class="stats-grid">
+            <article><strong data-count="60" data-suffix="+">0</strong><span>Farmers Surveyed</span></article>
+            <article><strong data-count="3" data-suffix="+">0</strong><span>Awareness Sessions</span></article>
+            <article><strong data-count="8">0</strong><span>Weeks Community Service</span></article>
+            <article><strong data-count="5">0</strong><span>Schemes Explained</span></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-band">
+      <div class="container utility-row">
+        <div><strong id="currentDate">Loading date...</strong><span>Current date and time</span></div>
+        <div><strong id="visitorCounter">0</strong><span>Portal visits on this browser</span></div>
+        <div><strong id="weatherWidget">28 C, clear</strong><span>Mock village weather</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container split">
+        <div class="section-copy reveal">
+          <p class="eyebrow">About Rural Development</p>
+          <h2>Stronger villages begin with informed communities.</h2>
+          <p>Rural development improves living standards in villages through better agriculture, infrastructure, education, health, employment, and access to government services. It helps farmers adopt sustainable practices while protecting soil, water, biodiversity, and local livelihoods.</p>
+          <div class="pill-grid">
+            <span>Meaning: inclusive village progress</span>
+            <span>Need: better income and resilience</span>
+            <span>Benefits: food security and employment</span>
+            <span>Challenges: climate risk and low awareness</span>
+            <span>Future: digital, sustainable, farmer-first growth</span>
+          </div>
+        </div>
+        <div class="info-visual reveal delay-1">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Green agricultural fields representing rural development">
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted" id="agriculture">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Agriculture Awareness Program</p>
+          <h2>Knowledge that improves farm decisions.</h2>
+          <p>The program connects farmers with practical guidance on soil health, water conservation, crop protection, digital tools, sustainable inputs, food security, and welfare schemes.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="glass-card reveal"><h3>Purpose</h3><p>Bridge the awareness gap between modern agricultural practices and day-to-day village farming decisions.</p></article>
+          <article class="glass-card reveal"><h3>Goals</h3><p>Improve soil fertility, reduce input waste, encourage organic methods, and raise scheme enrollment.</p></article>
+          <article class="glass-card reveal"><h3>Climate-Smart Farming</h3><p>Promote resilient crop choices, efficient water use, and timely advisories for changing weather patterns.</p></article>
+          <article class="glass-card reveal"><h3>Digital Agriculture</h3><p>Introduce mobile advisories, market price portals, e-NAM, weather alerts, and precision planning tools.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="objectives">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Objectives</p>
+          <h2>Clear targets for community impact.</h2>
+        </div>
+        <div class="card-grid compact" id="objectiveCards"></div>
+      </div>
+    </section>
+
+    <section class="section muted" id="importance">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Importance of Agriculture</p>
+          <h2>Agriculture is the foundation of rural prosperity.</h2>
+        </div>
+        <div class="infographic-grid">
+          <article><strong>Food Security</strong><span>Reliable local production keeps villages nourished.</span></article>
+          <article><strong>Employment</strong><span>Farming supports cultivators, labourers, traders, and artisans.</span></article>
+          <article><strong>Economic Growth</strong><span>Farm income improves demand for local services.</span></article>
+          <article><strong>Exports</strong><span>Quality produce strengthens regional and national markets.</span></article>
+          <article><strong>Environment</strong><span>Sustainable practices protect soil, water, and biodiversity.</span></article>
+          <article><strong>Agro Industries</strong><span>Processing, storage, and transport create rural enterprises.</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="modern">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Modern Farming Techniques</p>
+          <h2>Practical innovation for higher yield and lower waste.</h2>
+        </div>
+        <div class="card-grid" id="modernCards"></div>
+      </div>
+    </section>
+
+    <section class="section muted" id="soil">
+      <div class="container dashboard-grid">
+        <div class="section-copy reveal">
+          <p class="eyebrow">Soil Health</p>
+          <h2>Healthy soil is the first crop protection system.</h2>
+          <p>Soil testing, Soil Health Cards, organic compost, vermicomposting, bio fertilizers, micronutrient correction, pH management, and cover crops help farmers use inputs scientifically.</p>
+          <div class="progress-list">
+            <label>Soil Testing Awareness <span>42%</span><i style="--value:42%"></i></label>
+            <label>Organic Compost Adoption <span>58%</span><i style="--value:58%"></i></label>
+            <label>Bio Fertilizer Interest <span>64%</span><i style="--value:64%"></i></label>
+          </div>
+        </div>
+        <div class="chart-card reveal delay-1">
+          <h3>Soil Practice Awareness</h3>
+          <canvas id="soilChart" width="420" height="280" aria-label="Soil health awareness bar chart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="irrigation">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Irrigation Methods</p>
+          <h2>Every drop must create value.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="glass-card"><h3>Drip Irrigation</h3><p>Best for fruit, vegetable, and row crops; saves water by delivering moisture near roots.</p></article>
+          <article class="glass-card"><h3>Sprinkler Irrigation</h3><p>Useful for light soils and uneven land where controlled spray improves coverage.</p></article>
+          <article class="glass-card"><h3>Rainwater Harvesting</h3><p>Farm ponds and recharge pits reduce dependence on borewells during dry months.</p></article>
+          <article class="glass-card"><h3>Solar Pumps</h3><p>Renewable pumping reduces recurring fuel costs when paired with careful scheduling.</p></article>
+        </div>
+        <div class="table-wrap reveal">
+          <table>
+            <caption>Irrigation comparison</caption>
+            <thead><tr><th>Method</th><th>Water Saving</th><th>Best Use</th><th>Awareness Tip</th></tr></thead>
+            <tbody>
+              <tr><td>Drip</td><td>High</td><td>Horticulture</td><td>Clean filters regularly.</td></tr>
+              <tr><td>Sprinkler</td><td>Medium</td><td>Field crops</td><td>Avoid windy hours.</td></tr>
+              <tr><td>Canal</td><td>Low-Medium</td><td>Paddy and command areas</td><td>Use field channels efficiently.</td></tr>
+              <tr><td>Micro Irrigation</td><td>High</td><td>Water-scarce farms</td><td>Check subsidy eligibility.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted" id="protection">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Crop Protection</p>
+          <h2>Prevention, monitoring, and safe intervention.</h2>
+        </div>
+        <div class="mini-timeline">
+          <article><span>1</span><h3>Seed Treatment</h3><p>Use healthy seed and recommended biological or chemical treatment.</p></article>
+          <article><span>2</span><h3>Integrated Pest Management</h3><p>Monitor fields, conserve beneficial insects, and spray only when needed.</p></article>
+          <article><span>3</span><h3>Organic Pesticides</h3><p>Neem-based solutions and bio-control reduce harmful residues.</p></article>
+          <article><span>4</span><h3>Safe Storage</h3><p>Dry produce properly and protect it from moisture, rodents, and pests.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="schemes">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Government Schemes</p>
+          <h2>Trusted resources farmers should know.</h2>
+        </div>
+        <div class="card-grid schemes-grid" id="schemeCards"></div>
+      </div>
+    </section>
+
+    <section class="section muted" id="survey">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Survey Dashboard</p>
+          <h2>Field findings from community interaction.</h2>
+        </div>
+        <div class="kpi-grid">
+          <article><strong data-count="60" data-suffix="+">0</strong><span>Farmers surveyed</span></article>
+          <article><strong data-count="3">0</strong><span>Villages covered</span></article>
+          <article><strong data-count="4">0</strong><span>Age groups studied</span></article>
+          <article><strong data-count="5">0</strong><span>Key findings</span></article>
+        </div>
+        <div class="charts-layout">
+          <div class="chart-card"><h3>Age Groups</h3><canvas id="ageChart" width="420" height="280"></canvas></div>
+          <div class="chart-card"><h3>Occupation Share</h3><canvas id="occupationChart" width="420" height="280"></canvas></div>
+        </div>
+        <div class="findings-grid">
+          <article>Most farmers use borewell irrigation.</article>
+          <article>Awareness of Soil Health Cards is still low.</article>
+          <article>Fertilizer usage is high and often not soil-test based.</article>
+          <article>Interest in organic farming is increasing.</article>
+          <article>More government scheme awareness is needed.</article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="timeline">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Weekly Activity Timeline</p>
+          <h2>Eight weeks of structured community service.</h2>
+        </div>
+        <div class="timeline" id="activityTimeline"></div>
+      </div>
+    </section>
+
+    <section class="section muted" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2>Project moments and field activities.</h2>
+        </div>
+        <div class="masonry" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Team</p>
+          <h2>Project team, guide, and coordinator.</h2>
+        </div>
+        <div class="team-grid" id="teamGrid"></div>
+      </div>
+    </section>
+
+    <section class="section muted">
+      <div class="container carousel-section">
+        <div>
+          <p class="eyebrow">Success Stories</p>
+          <h2>Voices from the awareness program.</h2>
+        </div>
+        <div class="quote-card" id="quoteCard" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="section-heading reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Frequently asked questions.</h2>
+        </div>
+        <div class="accordion" id="faqAccordion"></div>
+      </div>
+    </section>
+
+    <section class="section muted" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Connect with the project team.</h2>
+          <form id="contactForm">
+            <label>Name<input required type="text" name="name" placeholder="Your name"></label>
+            <label>Email<input required type="email" name="email" placeholder="you@example.com"></label>
+            <label>Phone<input type="tel" name="phone" placeholder="Mobile number"></label>
+            <label>Village<input type="text" name="village" placeholder="Village name"></label>
+            <label>Message<textarea required name="message" rows="5" placeholder="Write your message"></textarea></label>
+            <button class="btn primary" type="submit"><svg class="ui-icon" aria-hidden="true"><use href="#icon-send"></use></svg><span>Send Message</span></button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+        <aside class="contact-info reveal delay-1">
+          <div class="map-placeholder">
+            <iframe
+              title="Google map location for GATES Institute of Technology, Gooty"
+              src="https://www.google.com/maps?q=GATES%20Institute%20of%20Technology%2C%20Gooty%2C%20Andhra%20Pradesh&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <h3>GATES INSTITUTE OF TECHNOLOGY, GOOTY</h3>
+          <p>College Location: Gooty, Andhra Pradesh.</p>
+          <p>Community Service Project: Rural Development and Agriculture Awareness Program.</p>
+          <p>Email: csp@gatesit.ac.in<br>Phone: +91 90000 00000</p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=GATES%20Institute%20of%20Technology%2C%20Gooty%2C%20Andhra%20Pradesh">Open in Google Maps</a>
+          <div class="social-row">
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>Rural Development CSP</h2>
+        <p>A professional awareness portal for sustainable farming, farmer welfare, and village development.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#objectives">Objectives</a>
+        <a href="#survey">Survey Dashboard</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+      <div>
+        <h3>Government Websites</h3>
+        <a target="_blank" rel="noopener" href="https://agriwelfare.gov.in">Agriculture Welfare</a>
+        <a target="_blank" rel="noopener" href="https://icar.org.in">ICAR</a>
+        <a target="_blank" rel="noopener" href="https://pmkisan.gov.in">PM-KISAN</a>
+        <a target="_blank" rel="noopener" href="https://soilhealth.dac.gov.in">Soil Health</a>
+        <a target="_blank" rel="noopener" href="https://pmksy.gov.in">PMKSY</a>
+        <a target="_blank" rel="noopener" href="https://enam.gov.in">e-NAM</a>
+        <a target="_blank" rel="noopener" href="https://www.india.gov.in">India.gov.in</a>
+      </div>
+    </div>
+    <p class="copyright">Copyright 2026 GATES Institute of Technology. CSP Academic Year 2025-2026.</p>
+  </footer>
+
+  <button class="fab" id="floatingAction" aria-label="Open contact form"><svg class="ui-icon" aria-hidden="true"><use href="#icon-contact"></use></svg><span>Contact</span></button>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><svg class="ui-icon" aria-hidden="true"><use href="#icon-top"></use></svg><span>Top</span></button>
+
+  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Gallery image viewer">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">Close</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">Prev</button>
+    <figure>
+      <img id="lightboxImage" alt="">
+      <figcaption>
+        <strong id="lightboxTitle"></strong>
+        <span id="lightboxDesc"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image">Next</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
